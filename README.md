@@ -2,7 +2,7 @@
 
 **De la place, sans prise de tête.** Lagon libère de l'espace disque sur Mac, sans risque : tout passe par la Corbeille et peut être restauré.
 
-Conçu et développé par [Ikarha](https://ikarha.com).
+Conçu et développé par Ikarha.
 
 ## Télécharger
 
