@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="250 140 560 620" width="560" height="620">
+  <title>Lagon</title>
+  <defs>
+    <linearGradient id="tile" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#3FD3BE"/>
+      <stop offset="0.32" stop-color="#1FB5A3"/>
+      <stop offset="0.72" stop-color="#0E6B63"/>
+      <stop offset="1" stop-color="#0A3F3B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.47" r="0.42">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D3F3EC"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE49A"/>
+      <stop offset="1" stop-color="#F2A93B"/>
+    </linearGradient>
+  </defs>
+  <path d="M732.3 539.1 A222.0 222.0 0 1 1 484.9 291.7" fill="none" stroke="#0E6B63" stroke-width="84.0" stroke-linecap="round"/>
+  <path d="M673.2 232.8 Q686.6 337.4 791.2 350.8 Q686.6 364.1 673.2 468.8 Q659.9 364.1 555.2 350.8 Q659.9 337.4 673.2 232.8Z" fill="url(#sun)"/>
+
+</svg>

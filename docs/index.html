@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagon pour Mac : de la place, sans prise de tête</title>
+<meta name="description" content="Lagon libère de l'espace sur votre Mac sans risque : fichiers inutiles expliqués, carte du disque, gros fichiers, doublons, applications et leurs restes, santé des disques. Tout passe par la Corbeille. Pour macOS 14 ou plus récent.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F7F8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101917" media="(prefers-color-scheme: dark)">
+<!-- Adresses absolues : renseigner SITE_URL dans scripts/site.conf puis lancer scripts/update-site.sh -->
+<link rel="canonical" href="https://francoisassogba.github.io/lagon-releases/">
+<link rel="alternate" hreflang="fr" href="https://francoisassogba.github.io/lagon-releases/">
+<link rel="alternate" hreflang="en" href="https://francoisassogba.github.io/lagon-releases/en/">
+<link rel="alternate" hreflang="x-default" href="https://francoisassogba.github.io/lagon-releases/">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lagon">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Lagon pour Mac : de la place, sans prise de tête">
+<meta property="og:description" content="Libérez de l'espace sur votre Mac sans risque. Tout passe par la Corbeille et se remet en place depuis l'Historique.">
+<meta property="og:image" content="https://francoisassogba.github.io/lagon-releases/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'icône de Lagon et le slogan : De la place, sans prise de tête.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lagon pour Mac : de la place, sans prise de tête">
+<meta name="twitter:description" content="Libérez de l'espace sur votre Mac sans risque. Tout passe par la Corbeille et se remet en place depuis l'Historique.">
+<meta name="twitter:image" content="https://francoisassogba.github.io/lagon-releases/images/og-image.png">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-download" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v8.5M8.5 12.5 12 16l3.5-3.5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M10 4q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7Z"/><path d="M18.5 2.5v4M16.5 4.5h4M18.5 16v3.5M16.75 17.75h3.5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M6.5 9.5h11l2.5 10.5H4z"/><circle cx="12" cy="6" r="2.5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12h8.5"/><circle cx="12" cy="12" r="3.5"/></symbol>
+  <symbol id="i-copies" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-drive" viewBox="0 0 24 24"><rect x="2.5" y="7.5" width="19" height="10" rx="2.5"/><path d="M6 12.5h6"/><circle cx="17.5" cy="12.5" r="1"/></symbol>
+  <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m11.5 7 3.5-3.5 5.5 5.5-3.5 3.5z"/><path d="m13.25 8.75-8.9 8.9a1.77 1.77 0 0 0 2.5 2.5l8.9-8.9"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.35-5.65L4 8.7"/><path d="M4 4.5v4.2h4.2"/><path d="M12 8v4.2l2.8 1.8"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6.5h16M9.5 6.5V4h5v2.5M6 6.5 7 20h10l1-13.5M10 10.5v6M14 10.5v6"/></symbol>
+  <symbol id="i-mac" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M12 16.5V20M8.5 20h7"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.5v2"/></symbol>
+  <symbol id="i-warning" viewBox="0 0 24 24"><path d="M10.3 4.2a2 2 0 0 1 3.4 0l7.6 13.3a2 2 0 0 1-1.7 3H4.4a2 2 0 0 1-1.7-3z"/><path d="M12 9.5v4.5M12 17.25v.01"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo-mark.svg" alt="" width="26" height="26">Lagon</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#sans-risque">Sans risque</a>
+      <a href="#installation">Installation</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero">
+    <div class="wrap">
+      <img class="hero-icon" src="images/icon-256.png" srcset="images/icon-256.png 1x, images/icon-512.png 2x" width="152" height="152" alt="">
+      <h1>Lagon</h1>
+      <p class="tagline">De la place, sans prise de tête.</p>
+      <p class="lede">Lagon libère de l'espace sur votre Mac et vous dit, pour chaque fichier, s'il peut partir sans risque. Tout passe par la Corbeille&nbsp;: rien n'est perdu.</p>
+      <div class="download">
+        <a class="btn" data-download href="https://github.com/francoisassogba/lagon-releases/releases/latest/download/Lagon.dmg">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-download"/></svg>
+          Télécharger pour Mac
+        </a>
+        <p class="download-meta">Version <span data-version>1.3.0</span> · <span data-size>8,7&nbsp;Mo</span> · <a data-notes href="https://github.com/francoisassogba/lagon-releases/releases/latest">Notes de version</a></p>
+        <p class="download-meta">macOS 14 ou plus récent · Apple Silicon et Intel</p>
+      </div>
+      <figure class="shot">
+        <img src="images/screenshot-home.png" width="1120" height="780" alt="L'écran d'accueil de Lagon : l'espace libre du Mac dans un cercle et le bouton Libérer de l'espace.">
+      </figure>
+    </div>
+  </div>
+
+  <section id="fonctionnalites" aria-labelledby="titre-fonctionnalites">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="titre-fonctionnalites">Tout ce qui prend de la place, au même endroit</h2>
+        <p>Lagon parle le vocabulaire de tout le monde. Les détails techniques restent disponibles, sans jamais vous barrer la route.</p>
+      </div>
+      <ul class="features">
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+          <h3>Fichiers inutiles</h3>
+          <p>Fichiers temporaires, installateurs déjà utilisés, vieux téléchargements, anciennes sauvegardes d'iPhone. Chaque élément est expliqué en une phrase.</p>
+          <div class="badges"><span class="badge badge-safe">Sans risque</span><span class="badge badge-check">À vérifier</span></div>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>
+          <h3>Gros fichiers</h3>
+          <p>Retrouvez les fichiers de plus de 100&nbsp;Mo, triés par taille, par type et par date de dernière ouverture. Rien n'est coché d'avance.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-map"/></svg></span>
+          <h3>Carte du disque</h3>
+          <p>Voyez d'un coup d'œil ce qui occupe la place, dossier par dossier, en anneaux. Cliquez pour descendre dans un dossier, et mettez à la Corbeille ce qui ne sert plus.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-copies"/></svg></span>
+          <h3>Doublons</h3>
+          <p>Retrouvez les fichiers présents en plusieurs exemplaires, comparés par leur contenu. Lagon garde toujours un exemplaire de chacun.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-grid"/></svg></span>
+          <h3>Applications</h3>
+          <p>Désinstallez une ou plusieurs applications avec tous leurs fichiers&nbsp;: réglages, données, ouverture au démarrage. Pour un VPN ou un antivirus, Lagon retrouve aussi ses services et ses extensions système. Il repère les restes des applications déjà supprimées.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-drive"/></svg></span>
+          <h3>Disques et récupération</h3>
+          <p>Vérifiez la santé de vos disques et réparez-les. Retrouvez des photos, vidéos ou documents effacés d'une clé USB ou d'une carte mémoire.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-hammer"/></svg></span>
+          <h3>Développeurs</h3>
+          <p>Xcode et ses simulateurs, Docker, copies git, dossiers <span lang="en">node_modules</span> des projets oubliés. Cette section n'apparaît que si ces outils sont sur votre Mac.</p>
+        </li>
+        <li class="feature">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+          <h3>Nettoyage automatique</h3>
+          <p>Chaque semaine ou chaque mois, Lagon prépare un nettoyage et attend votre accord. L'espace libre reste visible dans la barre des menus.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sans-risque" class="trust" aria-labelledby="titre-sans-risque">
+    <div class="wrap trust-grid">
+      <div>
+        <div class="section-head">
+          <h2 id="titre-sans-risque">Sans risque, par principe</h2>
+          <p>Lagon est fait pour que vous n'ayez jamais peur de cliquer.</p>
+        </div>
+        <ul class="trust-list">
+          <li>
+            <span class="icon"><svg aria-hidden="true"><use href="#i-trash"/></svg></span>
+            <div><h3>Tout passe par la Corbeille</h3><p>Les fichiers nettoyés vont dans la Corbeille. Tant qu'elle n'est pas vidée, l'Historique les remet à leur place.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg aria-hidden="true"><use href="#i-mac"/></svg></span>
+            <div><h3>Rien ne quitte votre Mac</h3><p>Pas de compte, pas d'envoi de données. L'analyse se fait entièrement sur votre Mac.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>
+            <div><h3>L'accès complet au disque, expliqué</h3><p>macOS protège certains dossiers. Lagon a besoin de cet accès pour les lire et ne s'en sert que pour trouver ce qui peut être nettoyé. Vous pouvez le retirer à tout moment dans Réglages Système.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <div><h3>Ce dont macOS a besoin reste en place</h3><p>Lagon refuse de toucher aux dossiers du système, à votre dossier personnel et aux applications fournies avec macOS, même depuis la carte du disque.</p></div>
+          </li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/screenshot-map.png" width="1120" height="780" loading="lazy" alt="La carte du disque de Lagon : le contenu du Mac en anneaux, dossier par dossier, avec la liste des dossiers du plus gros au plus petit.">
+      </figure>
+    </div>
+  </section>
+
+  <section id="installation" aria-labelledby="titre-installation">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="titre-installation">Installer Lagon</h2>
+        <p>Trois étapes, une seule fois.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Glissez Lagon dans Applications</h3>
+          <p>Ouvrez le fichier téléchargé. Dans la fenêtre qui s'affiche, glissez l'icône de Lagon sur le dossier Applications.</p>
+        </li>
+        <li>
+          <h3>Ouvrez Lagon depuis Applications</h3>
+          <p>Lancez Lagon depuis le dossier Applications, et non depuis la fenêtre du fichier téléchargé. Vous pouvez ensuite éjecter ce fichier.</p>
+        </li>
+        <li>
+          <h3>Accordez l'accès complet au disque</h3>
+          <p>Ouvrez <span class="path">Réglages Système › Confidentialité et sécurité › Accès complet au disque</span> et activez Lagon. L'assistant de Lagon vous y guide.</p>
+          <p>Si Lagon n'est pas dans la liste, cliquez sur <span class="path">+</span> et choisissez Lagon dans le dossier Applications.</p>
+        </li>
+      </ol>
+
+      <!-- DÉBUT : app non signée. À supprimer quand Lagon sera signé et notarisé par Apple (bloc jusqu'à FIN, ici et dans en/index.html). -->
+      <aside class="note" aria-labelledby="titre-premiere-ouverture">
+        <svg aria-hidden="true"><use href="#i-warning"/></svg>
+        <div>
+          <h3 id="titre-premiere-ouverture">Première ouverture</h3>
+          <p>Lagon n'est pas encore signé par Apple, alors macOS demande une confirmation la première fois. Sur macOS 14, faites un clic droit sur Lagon dans Applications, choisissez Ouvrir, puis confirmez. Sur macOS 15 ou plus récent, ouvrez Lagon une fois, puis allez dans <span class="path">Réglages Système › Confidentialité et sécurité</span> et cliquez sur Ouvrir quand même.</p>
+          <p>Après chaque mise à jour, macOS peut aussi vous redemander l'accès complet au disque.</p>
+        </div>
+      </aside>
+      <!-- FIN : app non signée. -->
+    </div>
+  </section>
+
+  <section id="questions" aria-labelledby="titre-questions">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="titre-questions">Questions fréquentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Lagon peut-il supprimer quelque chose d'important&nbsp;?</summary>
+          <p>Lagon ne coche d'avance que ce qui est sans risque, et explique le reste. Tout ce qu'il nettoie va dans la Corbeille. Seules les images Docker, les simulateurs et les copies git sont supprimés définitivement, car ils n'ont pas de Corbeille&nbsp;: Lagon vous le dit avant.</p>
+        </details>
+        <details>
+          <summary>Comment remettre un fichier nettoyé par erreur&nbsp;?</summary>
+          <p>Ouvrez l'Historique, en bas de la barre latérale. Tant que la Corbeille n'est pas vidée, vous pouvez remettre un fichier ou tout un nettoyage à son emplacement d'origine. Un fichier existant n'est jamais écrasé.</p>
+        </details>
+        <details>
+          <summary>Pourquoi Lagon demande-t-il l'accès complet au disque&nbsp;?</summary>
+          <p>Sans cet accès, macOS empêche de lire la Corbeille, les données de certaines applications et quelques autres dossiers. Lagon s'en sert uniquement pour mesurer ce qui prend de la place et le nettoyer. Rien n'est envoyé.</p>
+        </details>
+        <details>
+          <summary>Mes fichiers sont-ils envoyés quelque part&nbsp;?</summary>
+          <p>Non. Lagon fonctionne sans compte et analyse votre Mac sur place. Aucune donnée ne quitte votre Mac.</p>
+        </details>
+        <details>
+          <summary>Sur quels Mac Lagon fonctionne-t-il&nbsp;?</summary>
+          <p>Sur tous les Mac avec macOS 14 ou plus récent, Apple Silicon comme Intel. Lagon est en français et en anglais, selon la langue de votre Mac, et vous pouvez changer de langue dans les Réglages.</p>
+        </details>
+        <details>
+          <summary>Comment désinstaller Lagon&nbsp;?</summary>
+          <p>Ouvrez les Réglages de Lagon et choisissez Désinstaller Lagon. L'app se met à la Corbeille, puis se ferme.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="titre-cta">
+    <div class="wrap">
+      <h2 id="titre-cta">Faites de la place, en toute tranquillité.</h2>
+      <div class="download">
+        <a class="btn" data-download href="https://github.com/francoisassogba/lagon-releases/releases/latest/download/Lagon.dmg">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-download"/></svg>
+          Télécharger pour Mac
+        </a>
+        <p class="download-meta">Version <span data-version>1.3.0</span> · <span data-size>8,7&nbsp;Mo</span> · macOS 14 ou plus récent</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p>Conçu et développé par Ikarha.</p>
+      <p>© <span data-year>2026</span> Ikarha. Tous droits réservés.</p>
+    </div>
+    <nav class="footer-links" aria-label="Liens">
+      <a data-notes href="https://github.com/francoisassogba/lagon-releases/releases/latest">Notes de version</a>
+      <a href="en/index.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
